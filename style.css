@@ -47,8 +47,8 @@
 }
 
 .logo{
-    width: 300px;
-    height: 300px;
+    width: 200px;
+    height: 200px;
 }
 
 
@@ -74,11 +74,13 @@ main{
     flex-direction: column;
     margin-left: 100px;
     margin-right: 500px;
+    margin-top: 80px;
 }
 
 .tituloBanner{
     font-size: 70px;
     font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
 }
 
 .textoBanner{
@@ -107,9 +109,9 @@ main{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
-    max-width: 1900px; 
+    max-width: 1500px; 
     margin: 0 auto;    
-    padding: 0 24px;   
+    padding: 0 10px;   
 }
 .cardProduto {
     width: 100%;       
@@ -120,6 +122,8 @@ main{
     overflow: hidden;  
     display: flex;
     flex-direction: column;
+    margin-bottom: 50px;
+    padding-bottom: 20px;
 }
 
 .imagensCard {
@@ -148,6 +152,8 @@ main{
     font-weight: 800;
     margin-left: 20px;
     margin-bottom: 10px;
+    margin-top: auto;
+    padding-top: 20px;
 }
 
 .parcelas{
@@ -168,3 +174,89 @@ main{
     gap: 10px;
     margin-top: 15px;
 }
+
+
+.rodape {
+  background-color: #14110f;
+  color: #e5e5e5;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  padding-top: 50px;
+}
+
+.secaoRodape {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.logoRodape {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+.logoRodape img{
+    width: 150px;
+    height: 150px;
+    margin-top: -30px
+}
+
+
+.contatos {
+  font-style: normal; 
+  display: flex;
+  flex: 1;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contatos dl {
+  margin: 0;
+}
+
+.contatos dt {
+  color: #8c8885;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.contatos dd {
+  margin: 0;
+  color: #f2f2f2;
+}
+
+.contatos a {
+  color: #f2f2f2;
+  text-decoration: none;
+}
+
+.contatos a:hover {
+  text-decoration: underline;
+}
+
+
+.secaoFinalRodape {
+  border-top: 1px solid #262220;
+  padding: 20px 24px;
+}
+
+.secaoFinalRodape small {
+  display: block;
+  max-width: 1280px;
+  margin: 0 auto;
+  color: #a39f9d;
+  font-size: 12px;
+}
+
